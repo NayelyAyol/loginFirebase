@@ -35,3 +35,18 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+// Estilos globales personalizados para tus alertas en la paleta morada
+.toast-success {
+  --background: #22c55e;
+  --color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+}
+
+.toast-error {
+  --background: #ef4444;
+  --color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+}

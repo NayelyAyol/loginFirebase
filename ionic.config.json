@@ -1,5 +1,7 @@
 {
   "name": "firebaseauth",
-  "integrations": {},
+  "integrations": {
+    "capacitor": {}
+  },
   "type": "angular-standalone"
 }
